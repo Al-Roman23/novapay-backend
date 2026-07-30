@@ -1,0 +1,35 @@
+{
+    "name": "transaction-service",
+    "version": "1.0.0",
+    "private": true,
+    "main": "index.js",
+    "scripts": {
+        "dev": "tsx src/index.ts",
+        "generate": "prisma generate",
+        "db:push": "prisma db push",
+        "studio": "prisma studio",
+        "test": "vitest run"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "@hono/node-server": "^1.19.12",
+        "@prisma/adapter-pg": "^7.6.0",
+        "@prisma/client": "^7.6.0",
+        "axios": "^1.14.0",
+        "bullmq": "^5.73.0",
+        "dotenv": "^17.4.0",
+        "hono": "^4.12.10",
+        "ioredis": "^5.10.1",
+        "pg": "^8.20.0",
+        "@novapay/observability": "*"
+    },
+    "devDependencies": {
+        "@types/node": "^25.5.2",
+        "prisma": "^7.6.0",
+        "tsx": "^4.21.0",
+        "typescript": "^6.0.2"
+    }
+}
